@@ -1,6 +1,8 @@
 <img src="assets/header.svg" width="100%" alt="Frane Spahija, Forward Deployed AI Engineer. I build AI agents that do the work, not just talk about it." />
 
-[LinkedIn](https://www.linkedin.com/in/frane-spahija/) · [Email](mailto:franespahija8@gmail.com) · [valtoratech.com](https://valtoratech.com)
+<a href="https://www.linkedin.com/in/frane-spahija/"><img src="assets/link-linkedin.svg" height="36" alt="LinkedIn" /></a>
+<a href="mailto:franespahija8@gmail.com"><img src="assets/link-email.svg" height="36" alt="Email" /></a>
+<a href="https://valtoratech.com"><img src="assets/link-valtora.svg" height="36" alt="valtoratech.com" /></a>
 
 At TechTorch I lead the flagship quoting agent and took the renewals agent live at a $1B+ enterprise SaaS company. Before that I was the founding engineer at MikAI Legal and co-founded BlizzardBerry.
 
