@@ -1,6 +1,4 @@
-### Hi, I'm Frane
-
-**Forward Deployed AI Engineer.** I build AI agents that enterprises run in production. US-born, based in Zagreb.
+<img src="assets/header.svg" width="100%" alt="Frane Spahija, Forward Deployed AI Engineer. I build AI agents that do the work, not just talk about it." />
 
 [LinkedIn](https://www.linkedin.com/in/frane-spahija/) · [Email](mailto:franespahija8@gmail.com) · [valtoratech.com](https://valtoratech.com)
 
@@ -23,16 +21,6 @@ The problem I care about most: turning LLMs into reliable systems inside real wo
 
 <img src="https://skillicons.dev/icons?i=python,ts,nodejs,nextjs,react,fastapi,postgres,supabase,aws,docker,vercel,git&theme=dark&perline=12" alt="Python, TypeScript, Node.js, Next.js, React, FastAPI, PostgreSQL, Supabase, AWS, Docker, Vercel, Git" />
 
-**AI:** LangGraph · Claude · OpenAI · Amazon Bedrock · Pinecone · RAG · Evals · Voice AI
+<img src="assets/ai-stack.svg" height="48" alt="LangGraph, LangChain, Claude, OpenAI, Gemini, ElevenLabs, LiveKit" />
 
-### Experience
-
-| When | Role | |
-| --- | --- | --- |
-| Oct 2025 – now | **FDE / AI SME**, TechTorch | Quoting and renewals agents, DocEx, AI products for a $1B+ financial advisory firm |
-| Oct 2025 – now | **Founder**, Valtora | AI engineering business building production AI systems |
-| May – Dec 2025 | **Co-founder**, BlizzardBerry | Embeddable AI agents for web apps |
-| Jul 2023 – Sep 2025 | **AI Software Engineer**, Encode | Founding engineer of MikAI Legal, built HalloJonathan |
-| 2022 | **Mathematics & Computer Science**, MIOC Zagreb | |
-
-<sub>English and Croatian, both native.</sub>
+Also Amazon Bedrock, Pinecone, RAG, evals and voice AI.

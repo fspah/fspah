@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img">
+<title>Frane Spahija, Forward Deployed AI Engineer. An agent run prepares a renewal step by step.</title>
+<defs>
+<radialGradient id="glow" cx="78%" cy="30%" r="60%"><stop offset="0" stop-color="#8b93ff" stop-opacity=".35"/><stop offset="1" stop-color="#8b93ff" stop-opacity="0"/></radialGradient>
+<linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c3c7ff"/></linearGradient>
+</defs>
+<style>
+.h{font:700 44px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif;letter-spacing:-1.5px}
+.s{font:500 17px -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
+.m{font:500 12px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;letter-spacing:.5px}
+.r{font:13px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;opacity:0;white-space:pre}
+.fade{opacity:0;animation:fade .9s ease-out .1s forwards}
+.fade2{opacity:0;animation:fade .9s ease-out .5s forwards}
+.dot{animation:pulse 1.8s ease-in-out infinite}
+.cur{animation:blink 1s steps(1) infinite}
+@keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+@keyframes pulse{50%{opacity:.3}}
+@keyframes blink{50%{opacity:0}}
+@keyframes l0{0%,6.7%{opacity:0;transform:translateY(6px)}10.6%,88%{opacity:1;transform:none}96%,100%{opacity:0}}@keyframes l1{0%,14.4%{opacity:0;transform:translateY(6px)}18.3%,88%{opacity:1;transform:none}96%,100%{opacity:0}}@keyframes l2{0%,22.2%{opacity:0;transform:translateY(6px)}26.1%,88%{opacity:1;transform:none}96%,100%{opacity:0}}@keyframes l3{0%,30.0%{opacity:0;transform:translateY(6px)}33.9%,88%{opacity:1;transform:none}96%,100%{opacity:0}}@keyframes l4{0%,37.8%{opacity:0;transform:translateY(6px)}41.7%,88%{opacity:1;transform:none}96%,100%{opacity:0}}@keyframes l5{0%,45.6%{opacity:0;transform:translateY(6px)}49.4%,88%{opacity:1;transform:none}96%,100%{opacity:0}}.l0{animation:l0 9s ease-out infinite}.l1{animation:l1 9s ease-out infinite}.l2{animation:l2 9s ease-out infinite}.l3{animation:l3 9s ease-out infinite}.l4{animation:l4 9s ease-out infinite}.l5{animation:l5 9s ease-out infinite}
+@media (prefers-reduced-motion:reduce){.r,.fade,.fade2{animation:none;opacity:1}.dot,.cur{animation:none}}
+</style>
+<rect width="900" height="250" rx="18" fill="#0c0c12"/>
+<rect width="900" height="250" rx="18" fill="url(#glow)"/>
+<rect x=".5" y=".5" width="899" height="249" rx="17.5" fill="none" stroke="#262635"/>
+<g class="fade">
+<circle class="dot" cx="44" cy="58" r="4" fill="#6ee7b7"/>
+<text class="m" x="56" y="62" fill="#9090a3">AGENT ONLINE · ZAGREB</text>
+<text class="h" x="40" y="128" fill="url(#name)">Frane Spahija</text>
+</g>
+<g class="fade2">
+<text class="s" x="42" y="162" fill="#c3c7ff">Forward Deployed AI Engineer</text>
+<text class="s" x="42" y="190" fill="#9090a3">I build AI agents that do the work,</text>
+<text class="s" x="42" y="212" fill="#9090a3">not just talk about it.</text>
+</g>
+<rect x="450" y="30" width="420" height="200" rx="12" fill="#14141d" stroke="#262635"/>
+<circle cx="468" cy="46" r="3.5" fill="#262635"/><circle cx="480" cy="46" r="3.5" fill="#262635"/><circle cx="492" cy="46" r="3.5" fill="#262635"/>
+<text class="m" x="852" y="50" fill="#5d5d70" text-anchor="end">renewals-agent · example run</text>
+<text class="r l0" xml:space="preserve" x="470" y="80" fill="#c3c7ff">&gt; "Prepare this renewal, flag anything odd"</text><text class="r l1" xml:space="preserve" x="470" y="104" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>read      contract, prior quote, usage</text><text class="r l2" xml:space="preserve" x="470" y="128" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>plan      renewal lines + pricing rules</text><text class="r l3" xml:space="preserve" x="470" y="152" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>act       draft quote in the sales system</text><text class="r l4" xml:space="preserve" x="470" y="176" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>evals     totals reconcile, 1 discount flagged</text><text class="r l5" xml:space="preserve" x="470" y="200" fill="#ffffff"><tspan fill="#8b93ff">→ </tspan>ready for human approval</text>
+<rect class="cur" x="470" y="213" width="8" height="14" fill="#8b93ff"/>
+</svg>
