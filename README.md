@@ -24,5 +24,3 @@ The problem I care about most: turning LLMs into reliable systems inside real wo
 <img src="https://skillicons.dev/icons?i=python,ts,nodejs,nextjs,react,fastapi,postgres,supabase,aws,docker,vercel,git&theme=dark&perline=12" alt="Python, TypeScript, Node.js, Next.js, React, FastAPI, PostgreSQL, Supabase, AWS, Docker, Vercel, Git" />
 
 <img src="assets/ai-stack.svg" height="48" alt="LangGraph, LangChain, Claude, OpenAI, Gemini, ElevenLabs, LiveKit" />
-
-Also Amazon Bedrock, Pinecone, RAG, evals and voice AI.
