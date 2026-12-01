@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="250" viewBox="0 0 900 250" role="img">
-<title>Frane Spahija, Forward Deployed AI Engineer. An agent run prepares a renewal step by step.</title>
+<title>Frane Spahija, Forward Deployed AI Engineer. An agent run goes from workflow to production step by step.</title>
 <defs>
 <radialGradient id="glow" cx="78%" cy="30%" r="60%"><stop offset="0" stop-color="#8b93ff" stop-opacity=".35"/><stop offset="1" stop-color="#8b93ff" stop-opacity="0"/></radialGradient>
 <linearGradient id="name" x1="0" x2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#c3c7ff"/></linearGradient>
@@ -34,7 +34,7 @@
 </g>
 <rect x="450" y="30" width="420" height="200" rx="12" fill="#14141d" stroke="#262635"/>
 <circle cx="468" cy="46" r="3.5" fill="#262635"/><circle cx="480" cy="46" r="3.5" fill="#262635"/><circle cx="492" cy="46" r="3.5" fill="#262635"/>
-<text class="m" x="852" y="50" fill="#5d5d70" text-anchor="end">renewals-agent · example run</text>
-<text class="r l0" xml:space="preserve" x="470" y="80" fill="#c3c7ff">&gt; "Prepare this renewal, flag anything odd"</text><text class="r l1" xml:space="preserve" x="470" y="104" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>read      contract, prior quote, usage</text><text class="r l2" xml:space="preserve" x="470" y="128" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>plan      renewal lines + pricing rules</text><text class="r l3" xml:space="preserve" x="470" y="152" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>act       draft quote in the sales system</text><text class="r l4" xml:space="preserve" x="470" y="176" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>evals     totals reconcile, 1 discount flagged</text><text class="r l5" xml:space="preserve" x="470" y="200" fill="#ffffff"><tspan fill="#8b93ff">→ </tspan>ready for human approval</text>
+<text class="m" x="852" y="50" fill="#5d5d70" text-anchor="end">how I ship an agent</text>
+<text class="r l0" xml:space="preserve" x="470" y="80" fill="#c3c7ff">&gt; "Turn this workflow into an agent"</text><text class="r l1" xml:space="preserve" x="470" y="104" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>map       workflow and edge cases</text><text class="r l2" xml:space="preserve" x="470" y="128" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>connect   tools, APIs and company data</text><text class="r l3" xml:space="preserve" x="470" y="152" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>build     agent + retrieval</text><text class="r l4" xml:space="preserve" x="470" y="176" fill="#d6d6e2"><tspan fill="#6ee7b7">✓ </tspan>evals     pass on real cases</text><text class="r l5" xml:space="preserve" x="470" y="200" fill="#ffffff"><tspan fill="#8b93ff">→ </tspan>live in production</text>
 <rect class="cur" x="470" y="213" width="8" height="14" fill="#8b93ff"/>
 </svg>
