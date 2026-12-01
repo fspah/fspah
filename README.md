@@ -35,7 +35,7 @@
 
 <div align="center">
 
-> 💡 **TL;DR**: US-born AI engineer based in Zagreb. I build AI agents that enterprises run in production. At TechTorch I lead the flagship quoting agent and took the renewals agent live at a $1B+ enterprise SaaS company. Before that: founding engineer at MikAI Legal and co-founder of BlizzardBerry.
+> US-born AI engineer based in Zagreb. I build AI agents that enterprises run in production. At TechTorch I lead the flagship quoting agent and took the renewals agent live at a $1B+ enterprise SaaS company. Before that: founding engineer at MikAI Legal and co-founder of BlizzardBerry.
 
 </div>
 
@@ -47,25 +47,16 @@ I'm most energized by one problem: turning LLMs into reliable systems that solve
 
 I work across AI agents and agentic workflows, LLM evals, RAG and voice AI, full stack.
 
-### 🛠️ Builds
+## 🤖 What I'm building
 
-<div align="center">
+- **Quoting & renewals agents** (TechTorch). I lead the flagship quoting agent, the core other engineers extend for client projects. The renewals agent I built is live at a $1B+ enterprise SaaS company.
+- **DocEx** (TechTorch). Turns invoices, contracts and bank statements into structured data.
+- **[Valtora](https://valtoratech.com)**. My AI engineering business: production AI systems for companies.
+- **[TokenMaxer](https://github.com/fspah/tokenmaxer)**. Open-source macOS manager for multiple Claude Code accounts, with usage-based switching.
 
-| Project | Role | Stack | Problem | Outcome | Link |
-| :-: | :-: | :-: | :-: | :-: | :-: |
-| **Renewals & Quoting Agents** | `Lead engineer` | `LangGraph`<br>`Claude`<br>`Python`<br>`TypeScript` | Enterprise quotes and renewals eat days of manual work | • Renewals agent live at a `$1B+` SaaS company<br>• Quoting agent is the core other engineers extend | Private |
-| **BlizzardBerry** | `Co-founder` | `Next.js`<br>`TypeScript`<br>`RAG`<br>`Tool calling` | Users want to say what they need, not hunt for buttons | • Embed an agent that executes real actions with `1` snippet | [Visit](https://blizzard-berry.vercel.app) |
-| **MikAI Legal** | `Founding engineer` | `FastAPI`<br>`PostgreSQL`<br>`Pinecone`<br>`AWS`<br>`React` | Keyword search misses what lawyers mean | • MVP to production<br>• Semantic search that beat keyword search | [Visit](https://mikai-legal.com) |
-| **DocEx** | `Builder` | `LLMs`<br>`Python` | Invoices, contracts and bank statements stuck as documents | • Structured data out of messy documents | Private |
-| **HalloJonathan** | `Engineer` | `LiveKit`<br>`ElevenLabs`<br>`Gemini` | Craftsmen miss client calls while on the job | • German voice agent that answers calls | Private |
-| **TokenMaxer** | `Solo dev` | `Node.js`<br>`macOS Keychain` | Juggling several Claude Code accounts | • Usage-based automatic switching, open source | [Repo](https://github.com/fspah/tokenmaxer) |
+**Before:** co-founded [BlizzardBerry](https://blizzard-berry.vercel.app) (AI agents any web app can embed with one snippet), founding engineer at [MikAI Legal](https://mikai-legal.com) (semantic search + RAG for legal discovery), and built HalloJonathan, a German voice agent for craftsmen.
 
-</div>
-
-### 📈 Experience (TL;DR)
-
-<details>
-<summary>Click to expand experience</summary>
+## 📈 Experience
 
 #### 🚀 Now
 
@@ -90,7 +81,6 @@ I work across AI agents and agentic workflows, LLM evals, RAG and voice AI, full
 
 - **Mathematics & Computer Science**, MIOC, Zagreb _(2022)_
 
-</details>
 
 ---
 
