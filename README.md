@@ -58,7 +58,6 @@ I work across AI agents and agentic workflows, LLM evals, RAG and voice AI, full
 | **MikAI Legal** | `Founding engineer` | `FastAPI`<br>`PostgreSQL`<br>`Pinecone`<br>`AWS`<br>`React` | Keyword search misses what lawyers mean | • MVP to production<br>• Semantic search that beat keyword search | [Visit](https://mikai-legal.com) |
 | **DocEx** | `Builder` | `LLMs`<br>`Python` | Invoices, contracts and bank statements stuck as documents | • Structured data out of messy documents | Private |
 | **HalloJonathan** | `Engineer` | `LiveKit`<br>`ElevenLabs`<br>`Gemini` | Craftsmen miss client calls while on the job | • German voice agent that answers calls | Private |
-| **Sacrament Map** | `Solo dev` | `Next.js`<br>`MapLibre`<br>`LLM extraction` | Mass and confession times go stale | • AI pipeline keeps schedules fresh, with sources | [Visit](https://sacrament-map.vercel.app) |
 | **TokenMaxer** | `Solo dev` | `Node.js`<br>`macOS Keychain` | Juggling several Claude Code accounts | • Usage-based automatic switching, open source | [Repo](https://github.com/fspah/tokenmaxer) |
 
 </div>
